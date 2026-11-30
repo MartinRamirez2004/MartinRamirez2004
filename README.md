@@ -2,7 +2,7 @@
 
 🌙 ¡Buenas noches!
 
-🕓 Hora inicial: 06:28 PM (Colombia)
+🕓 Hora inicial: 11:59 PM (Colombia)
 (El reloj sera actualizado automaticamente cada hora)
 
 ---
