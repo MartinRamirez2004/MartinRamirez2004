@@ -2,7 +2,7 @@
 
 ☀️ ¡Buenos días!
 
-🕓 Hora inicial: 05:10 AM (Colombia)
+🕓 Hora inicial: 11:32 AM (Colombia)
 (El reloj sera actualizado automaticamente cada hora)
 
 ---
