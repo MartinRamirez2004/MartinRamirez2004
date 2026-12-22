@@ -1,8 +1,8 @@
 # Hola, soy Martin 👋
 
-🌙 ¡Buenas noches!
+☀️ ¡Buenos días!
 
-🕓 Hora inicial: 11:47 PM (Colombia)
+🕓 Hora inicial: 07:17 AM (Colombia)
 (El reloj sera actualizado automaticamente cada hora)
 
 ---
